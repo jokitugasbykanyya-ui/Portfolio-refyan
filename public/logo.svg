@@ -1,0 +1,29 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background Circle with Gradient -->
+  <circle cx="256" cy="256" r="256" fill="url(#gradient1)"/>
+  
+  <!-- Gradient Definitions -->
+  <defs>
+    <linearGradient id="gradient1" x1="0" y1="0" x2="512" y2="512" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2563eb"/>
+      <stop offset="50%" stop-color="#9333ea"/>
+      <stop offset="100%" stop-color="#ec4899"/>
+    </linearGradient>
+    
+    <linearGradient id="gradient2" x1="0" y1="0" x2="512" y2="512" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#e0e7ff"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Inner Circle for depth -->
+  <circle cx="256" cy="256" r="220" fill="url(#gradient2)" opacity="0.1"/>
+  
+  <!-- RGZ Text -->
+  <text x="256" y="310" font-family="Arial, sans-serif" font-size="180" font-weight="900" text-anchor="middle" fill="white" letter-spacing="-10">
+    RGZ
+  </text>
+  
+  <!-- Decorative Accent Line -->
+  <line x1="150" y1="340" x2="362" y2="340" stroke="white" stroke-width="8" stroke-linecap="round" opacity="0.8"/>
+</svg>
